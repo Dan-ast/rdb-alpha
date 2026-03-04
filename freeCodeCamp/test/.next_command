@@ -46,3 +46,7 @@ cd test
 pwd
 list
 ls --color=auto
+cd . .
+cd..
+cd . .
+cd ..
