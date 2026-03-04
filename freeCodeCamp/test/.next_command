@@ -56,3 +56,7 @@ clear
 ls --color=auto
 cd node_modules
 ls --color=auto
+-ls
+-l
+ls --color=auto node_modules -l
+ls --color=auto -l
