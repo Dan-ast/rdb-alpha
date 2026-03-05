@@ -344,3 +344,10 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 cd website
 ls --color=auto
 rmdir images
+cd images
+ls --color=auto
+cd ..
+rm background.jpg website/images
+cd images
+rm backgound.jpg
+rm background.jpg
