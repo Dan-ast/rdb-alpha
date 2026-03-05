@@ -351,3 +351,6 @@ rm background.jpg website/images
 cd images
 rm backgound.jpg
 rm background.jpg
+cd website
+cd ..
+rmdir images
